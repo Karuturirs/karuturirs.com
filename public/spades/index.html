@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spades &amp; Judgement Scorekeeper | Physical Card Game Companion</title>
+  <meta name="description" content="A fast, sleek companion application for physical card games of Spades, Judgement, and Contract Whist. Built with Rust WebAssembly (Leptos) and Tauri v2 by Ravi Sankar Karuturi." />
+  <meta name="keywords" content="Spades scorekeeper, Judgement card game, Contract Whist, Rust WebAssembly, Leptos, Tauri v2, Ravi Sankar Karuturi, card score keeper" />
+  <meta name="author" content="Ravi Sankar Karuturi" />
+  <link rel="canonical" href="https://karuturirs.com/spades/" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://karuturirs.com/spades/" />
+  <meta property="og:title" content="Spades &amp; Judgement Scorekeeper | Physical Card Game Companion" />
+  <meta property="og:description" content="Fast, reactive scorekeeper companion for physical card games of Spades, Judgement, and Contract Whist. Built with Rust WebAssembly and Tauri v2." />
+  <meta property="og:image" content="https://karuturirs.com/spades/icon.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:url" content="https://karuturirs.com/spades/" />
+  <meta name="twitter:title" content="Spades &amp; Judgement Scorekeeper" />
+  <meta name="twitter:description" content="Fast, reactive scorekeeper companion for physical card games of Spades, Judgement, and Contract Whist." />
+  <meta name="twitter:image" content="https://karuturirs.com/spades/icon.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/spades/icon.png" />
+  <link rel="apple-touch-icon" href="/spades/icon.png" />
+
+  <!-- Google Tag Manager / Analytics Telemetry -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NP2H8LS7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'GTM-NP2H8LS7', {
+      page_path: '/spades/',
+      page_title: 'Spades & Judgement Scorekeeper'
+    });
+    gtag('event', 'page_view', {
+      page_path: '/spades/',
+      page_title: 'Spades & Judgement Scorekeeper'
+    });
+  </script>
+  <script src="/js/analytics.js"></script>
+  <!-- End Google Tag Manager -->
+
+  <link rel="stylesheet" href="/spades/style-85543affb4a28556.css" />
+  <link rel="modulepreload" href="/spades/spades-frontend-84451019d49118f0.js" crossorigin="anonymous">
+  <link rel="preload" href="/spades/spades-frontend-84451019d49118f0_bg.wasm" crossorigin="anonymous" as="fetch" type="application/wasm">
+
+  <style>
+    .spades-home-pill {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 99999;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: #cbd5e1;
+      background: rgba(15, 23, 42, 0.90);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 8px 16px;
+      border-radius: 9999px;
+      text-decoration: none;
+      box-shadow: 0 6px 20px -4px rgba(0, 0, 0, 0.6);
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .spades-home-pill:hover {
+      color: #ffffff;
+      background: rgba(30, 41, 59, 0.96);
+      border-color: rgba(99, 102, 241, 0.6);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px -4px rgba(99, 102, 241, 0.35);
+    }
+  </style>
+</head>
+<body>
+  <!-- Floating Return Badge -->
+  <a href="/" class="spades-home-pill" title="Return to Ravi Sankar Karuturi's portfolio">
+    <span>🏠</span>
+    <span>karuturirs.com</span>
+  </a>
+
+  <script type="module">
+    import init, * as bindings from '/spades/spades-frontend-84451019d49118f0.js';
+    const wasm = await init({ module_or_path: '/spades/spades-frontend-84451019d49118f0_bg.wasm' });
+    window.wasmBindings = bindings;
+    dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+  </script>
+</body>
+</html>

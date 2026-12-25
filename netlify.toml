@@ -9,6 +9,16 @@
   package = "@netlify/plugin-lighthouse"
 
 [[redirects]]
+  from = "/spades"
+  to = "/spades/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/spades/*"
+  to = "/spades/:splat"
+  status = 200
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
