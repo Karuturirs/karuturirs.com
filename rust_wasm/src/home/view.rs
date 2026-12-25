@@ -233,51 +233,6 @@ pub fn render_home_html() -> String {
     </div>
   </section>
 
-  <!-- SPOTLIGHT SECTION: KIDS SCHOOL LEARNING -->
-  <section class="spotlight-section">
-    <div class="spotlight-card">
-      <div class="spotlight-content">
-        <div class="spotlight-badge">
-          <span class="badge-star">🌟</span>
-          <span>Interactive Showcase Application</span>
-        </div>
-        <h2 class="spotlight-title">Kids School Learning</h2>
-        <p class="spotlight-desc">
-          Full-featured educational suite crafted for Pre-K through Grade 4 explorers. Packed with step-by-step mental math tricks, ten-frame counting visuals, spelling tiles, WebAudio real-time sounds, and built-in speech reader!
-        </p>
-        <div class="spotlight-features">
-          <div class="feature-pill"><span class="feat-ico">👶</span> Pre-K to Grade 4 Modes</div>
-          <div class="feature-pill"><span class="feat-ico">🔟</span> Ten-Frames &amp; Mental Math</div>
-          <div class="feature-pill"><span class="feat-ico">🗣️</span> Voice Question Reader</div>
-          <div class="feature-pill"><span class="feat-ico">🎵</span> WebAudio Chimes &amp; Tones</div>
-          <div class="feature-pill"><span class="feat-ico">📝</span> Live Review Queue &amp; Tricks</div>
-          <div class="feature-pill"><span class="feat-ico">🔒</span> 100% Free &amp; Ad-Free</div>
-        </div>
-        <div class="spotlight-actions">
-          <a href="/kids-school-learning" class="btn-primary" onclick="event.preventDefault(); window.navigateTo('/kids-school-learning');">
-            <span>Play Educational Games</span>
-            <span class="btn-arrow">&rarr;</span>
-          </a>
-        </div>
-      </div>
-      <div class="spotlight-preview">
-        <div class="preview-mascot">🦉</div>
-        <h3 class="preview-title">14 Fun Learning Games</h3>
-        <p class="preview-subtitle">
-          Colors, Animals, Shapes, Phonics, Counting, Addition, Take-Away, Times Tables, Spelling, Rhymes &amp; The Big Adventure!
-        </p>
-        <div class="preview-badges">
-          <span class="pbadge">Pre-K</span>
-          <span class="pbadge">Kindergarten</span>
-          <span class="pbadge">Grade 1-4</span>
-        </div>
-        <a href="/kids-school-learning" class="btn-preview-play" onclick="event.preventDefault(); window.navigateTo('/kids-school-learning');">
-          Launch Live App &rarr;
-        </a>
-      </div>
-    </div>
-  </section>
-
   <!-- PROJECTS SECTION -->
   <section class="section-wrapper" id="projects">
     <div class="section-header">
@@ -285,7 +240,41 @@ pub fn render_home_html() -> String {
       <p class="section-subtitle">Open-source utilities, distributed services, and interactive web software</p>
     </div>
     <div class="projects-grid">
-      <!-- Project 1: Kids Learning -->
+      <!-- Project 1: Spades & Judgement Scorekeeper -->
+      <div class="project-card">
+        <div>
+          <div class="project-top-row">
+            <div class="project-icon-box">♠️</div>
+            <span class="badge-live">Live Web &amp; macOS App</span>
+          </div>
+          <h3 class="project-title">Spades &amp; Judgement Scorekeeper</h3>
+          <p class="project-desc">
+            A fast, sleek companion application for physical card games of Spades, Judgement, and Contract Whist. Features cyclic dealer tracking, 2-phase bidding &amp; tricks tracking with live score projections, smart trick balance validation, 13 &amp; 25-round pyramid modes, and refresh-resilient auto-save. Built with Rust WebAssembly and packaged as a native desktop app with Tauri v2.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">Rust</span>
+            <span class="project-tag">WebAssembly</span>
+            <span class="project-tag">Leptos</span>
+            <span class="project-tag">Tauri v2</span>
+            <span class="project-tag">macOS</span>
+            <span class="project-tag">Card Games</span>
+          </div>
+        </div>
+        <div class="project-footer">
+          <div class="project-links-row">
+            <a href="/spades/" class="project-link">
+              <span>Play in Browser</span>
+              <span class="link-arrow">&rarr;</span>
+            </a>
+            <a href="https://github.com/Karuturirs/Spades-CardGame" target="_blank" rel="noreferrer" class="project-link">
+              <span>GitHub &amp; macOS App</span>
+              <span class="link-arrow">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: Kids Learning -->
       <div class="project-card">
         <div>
           <div class="project-top-row">

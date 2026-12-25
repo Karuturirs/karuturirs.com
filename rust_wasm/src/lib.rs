@@ -32,6 +32,13 @@ extern "C" {
 
 #[wasm_bindgen]
 pub fn navigate_to(path: &str) {
+    if path.starts_with("/spades") {
+        if let Some(win) = web_sys::window() {
+            let _ = win.location().set_href(path);
+        }
+        return;
+    }
+
     STATE.with(|s| {
         let mut state = s.borrow_mut();
         state.current_path = path.to_string();
