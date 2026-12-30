@@ -45,9 +45,9 @@
   <script src="/js/analytics.js"></script>
   <!-- End Google Tag Manager -->
 
-  <link rel="stylesheet" href="/spades/style-85543affb4a28556.css" />
-  <link rel="modulepreload" href="/spades/spades-frontend-84451019d49118f0.js" crossorigin="anonymous">
-  <link rel="preload" href="/spades/spades-frontend-84451019d49118f0_bg.wasm" crossorigin="anonymous" as="fetch" type="application/wasm">
+  <link rel="stylesheet" href="/spades/style-79518d6884b4d225.css" />
+  <link rel="modulepreload" href="/spades/spades-frontend-9210ee2590d561c8.js" crossorigin="anonymous">
+  <link rel="preload" href="/spades/spades-frontend-9210ee2590d561c8_bg.wasm" crossorigin="anonymous" as="fetch" type="application/wasm">
 
   <style>
     .spades-home-pill {
@@ -89,8 +89,8 @@
   </a>
 
   <script type="module">
-    import init, * as bindings from '/spades/spades-frontend-84451019d49118f0.js';
-    const wasm = await init({ module_or_path: '/spades/spades-frontend-84451019d49118f0_bg.wasm' });
+    import init, * as bindings from '/spades/spades-frontend-9210ee2590d561c8.js';
+    const wasm = await init({ module_or_path: '/spades/spades-frontend-9210ee2590d561c8_bg.wasm' });
     window.wasmBindings = bindings;
     dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
   </script>

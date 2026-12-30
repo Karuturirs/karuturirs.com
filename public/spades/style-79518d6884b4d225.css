@@ -365,11 +365,13 @@ button:active {
 
 .player-count-picker {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
 }
 
 .btn-count {
-  flex: 1;
+  flex: 1 1 calc(16.666% - 8px);
+  min-width: 40px;
   padding: 12px 0;
   font-size: 16px;
   font-weight: 700;
@@ -392,8 +394,8 @@ button:active {
 }
 
 .player-inputs-grid {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   gap: 10px;
 }
 
